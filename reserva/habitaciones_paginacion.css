@@ -1,0 +1,63 @@
+.table-bordered th,
+td {
+  border-bottom: 2px solid #000;
+  border-right: 1px solid #000;
+  padding-left: 11px;
+  padding-right: 12px;
+  font-size: 15px;
+
+}
+
+
+.table-bordered th {
+  background-color: #ded1d1;
+  border-collapse: collapse;
+}
+
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.pagination a {
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border: 1px solid #ddd;
+  margin: 0 4px;
+  border-radius: 4px;
+  background-color: #082032;
+
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+.page-link {
+  padding: 8px 16px;
+  color: white;
+   background-color: #082032;  
+  border: 1px solid white;  
+}
+
+.page-link:hover {
+  color: black;  
+  background-color: white;  
+}
+
+.page-item.active .page-link {
+  color: black;  
+  background-color: white;  
+  border: 2px solid black;  
+}
+ 
+
+
+ 
